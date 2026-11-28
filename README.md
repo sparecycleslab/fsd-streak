@@ -10,19 +10,19 @@ Links are shareable. The address bar updates as you type (`.../fsd-streak/?f=142
 
 ## The math
 
-Let \(f\) be distance already driven on FSD and \(t\) be total distance driven. Your current ratio is
+Let $f$ be distance already driven on FSD and $t$ be total distance driven. Your current ratio is
 
-\[
+$$
 r_0 = f / t
-\]
+$$
 
-To reach a higher target ratio \(r\) by driving only on FSD, the extra distance \(x\) is
+To reach a higher target ratio $r$ by driving only on FSD, the extra distance $x$ is
 
-\[
+$$
 x(r) = \frac{t - f}{1 - r} - t = \frac{r t - f}{1 - r}
-\]
+$$
 
-A quick sanity check: if you are at 93.2%, getting to 94% takes about \(0.1333 \times t\) of perfect FSD. After that the curve gets steep in a hurry. 99.9% is, for most of us, a lifetime of flawless driving.
+A quick sanity check: if you are at 93.2%, getting to 94% takes about $0.1333 \times t$ of perfect FSD. After that the curve gets steep in a hurry. 99.9% is, for most of us, a lifetime of flawless driving.
 
 This is a simple ratio of two odometer numbers. Tesla’s in-car FSD stats may be computed differently. The page is not affiliated with Tesla, Inc.
 
