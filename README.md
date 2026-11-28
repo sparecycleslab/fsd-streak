@@ -6,7 +6,7 @@ Live page: [https://sparecycleslab.github.io/fsd-streak/](https://sparecycleslab
 
 Enter the distance you have already driven on FSD and your total distance. The page shows your current ratio, the perfect-FSD distance needed for a few milestones (the next whole percent, 95%, 99%, and 99.9%), and a curve that starts at your current score and climbs toward 99%. Units can be miles or kilometers; they only change the labels. The math is the same either way.
 
-Links are shareable. The address bar updates as you type (`?f=14232&t=15270&u=mi`), and **Copy link to my numbers** copies that URL so someone else can open your exact result.
+Links are shareable. The address bar updates as you type (`.../fsd-streak/?f=14232&t=15270&u=mi`), and **Copy link to my numbers** copies that URL so someone else can open your exact result.
 
 ## The math
 
