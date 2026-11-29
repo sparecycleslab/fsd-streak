@@ -26,35 +26,6 @@ A quick sanity check: if you are at 93.2%, getting to 94% takes about $0.1333 \t
 
 This is a simple ratio of two odometer numbers. Tesla’s in-car FSD stats may be computed differently. The page is not affiliated with Tesla, Inc.
 
-## Publish on GitHub Pages
-
-The site is a static `index.html` (plus `og.png` for link previews). There is no build step.
-
-1. Create a public repository named `fsd-streak` under [github.com/sparecycleslab](https://github.com/sparecycleslab), with no README, license, or `.gitignore` (this folder already has those files).
-
-   ```bash
-   gh repo create sparecycleslab/fsd-streak --public --description "FSD perfect streak calculator"
-   ```
-
-   Or create it in the GitHub UI: **New repository** → name `fsd-streak` → Public → create, and do not add a README.
-
-2. From this folder, add the remote and push the `main` branch:
-
-   ```bash
-   git remote add origin https://github.com/sparecycleslab/fsd-streak.git
-   git push -u origin main
-   ```
-
-   SSH works the same way if you prefer: `git@github.com:sparecycleslab/fsd-streak.git`.
-
-3. On GitHub, open the repo → **Settings** → **Pages**. Under **Build and deployment**, set:
-
-   - Source: **Deploy from a branch**
-   - Branch: **main**, folder: **/ (root)**
-   - **Save**
-
-   After a minute or two the site will be live at `https://sparecycleslab.github.io/fsd-streak/`.
-
 ## Author
 
 Spare Cycles Lab ([sparecycleslab@gmail.com](mailto:sparecycleslab@gmail.com))
